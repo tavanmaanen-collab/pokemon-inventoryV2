@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pkm-red: #E3350D;
+  --pkm-yellow: #F5C518;
+  --pkm-blue: #1A73E8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f9f9f7;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  #print-area, #print-area * { visibility: visible; }
+  #print-area { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-start; padding-top: 40px; }
+}
